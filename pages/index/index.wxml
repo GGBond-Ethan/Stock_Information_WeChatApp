@@ -1,0 +1,96 @@
+<navigation-bar title="市场情报终端" back="{{false}}" color="#edf4ff" background="#0b0f14"></navigation-bar>
+<view class="page-shell">
+  <view class="hero terminal-panel">
+    <view class="hero-copy">
+      <view class="terminal-kicker">MARKET INTEL TERMINAL</view>
+      <view class="hero-title">热点题材与全球事件日历</view>
+      <view class="hero-sub">Mock 数据模式 · {{today}}</view>
+    </view>
+    <view class="status-pill">非投资建议</view>
+  </view>
+
+  <view class="hero-stats">
+    <view class="stat terminal-panel">
+      <text class="stat-num market-red mono-num">{{hotTopics.length}}</text>
+      <text class="stat-label">今日热点</text>
+    </view>
+    <view class="stat terminal-panel">
+      <text class="stat-num market-gold mono-num">{{todayEvents.length}}</text>
+      <text class="stat-label">今日事件</text>
+    </view>
+    <view class="stat terminal-panel">
+      <text class="stat-num market-cyan mono-num">{{highImpactItems.length}}</text>
+      <text class="stat-label">高影响级别</text>
+    </view>
+    <view class="stat terminal-panel">
+      <text class="stat-num market-green mono-num">4</text>
+      <text class="stat-label">覆盖市场</text>
+    </view>
+  </view>
+
+  <view class="quick-grid">
+    <button class="quick terminal-panel" bindtap="goTopics">
+      <text class="quick-title">题材筛选</text>
+      <text class="quick-desc">搜索热点、板块、股票</text>
+    </button>
+    <button class="quick terminal-panel" bindtap="goCalendar">
+      <text class="quick-title">事件日历</text>
+      <text class="quick-desc">宏观、财报、会议</text>
+    </button>
+  </view>
+
+  <view class="section-title">
+    <text>今日热点</text>
+    <text class="muted" bindtap="goTopics">查看全部 ›</text>
+  </view>
+  <market-card
+    wx:for="{{hotTopics}}"
+    wx:key="id"
+    item-id="{{item.id}}"
+    item-type="topic"
+    title="{{item.title}}"
+    summary="{{item.summary}}"
+    source="{{item.source}}"
+    time="{{item.published_at}}"
+    impact-level="{{item.impact_level}}"
+    sentiment="{{item.sentiment}}"
+    sectors="{{item.related_sectors}}"
+    bind:open="openTopic"
+  />
+
+  <view class="section-title">
+    <text>今日重点事件</text>
+    <text class="muted" bindtap="goCalendar">进入日历 ›</text>
+  </view>
+  <view wx:for="{{todayEvents}}" wx:key="id" class="event-line terminal-panel" data-id="{{item.id}}" bindtap="openEvent">
+    <view>
+      <view class="event-title">{{item.title}}</view>
+      <view class="event-meta">{{item.event_time}} · {{item.event_type}} · {{item.market_scope_text}}</view>
+    </view>
+    <impact-badge level="{{item.impact_level}}" />
+  </view>
+  <view wx:if="{{todayEvents.length === 0}}" class="event-line terminal-panel">
+    <view>
+      <view class="event-title">今日暂无重点事件</view>
+      <view class="event-meta">可切换到事件日历查看本月安排</view>
+    </view>
+  </view>
+
+  <view class="section-title">
+    <text>高影响级别</text>
+  </view>
+  <market-card
+    wx:for="{{highImpactItems}}"
+    wx:key="id"
+    item-id="{{item.id}}"
+    item-type="topic"
+    title="{{item.title}}"
+    summary="{{item.summary}}"
+    source="{{item.source}}"
+    time="{{item.published_at}}"
+    impact-level="{{item.impact_level}}"
+    sentiment="{{item.sentiment}}"
+    sectors="{{item.related_sectors}}"
+    bind:open="openTopic"
+  />
+</view>

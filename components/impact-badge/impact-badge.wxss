@@ -1,0 +1,28 @@
+.impact {
+  min-width: 56rpx;
+  padding: 6rpx 12rpx;
+  border: 1rpx solid transparent;
+  border-radius: 6rpx;
+  font-size: 22rpx;
+  font-weight: 700;
+  text-align: center;
+  font-family: "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.impact-high {
+  color: #ffb8b4;
+  border-color: rgba(255, 90, 82, 0.44);
+  background: rgba(255, 90, 82, 0.12);
+}
+
+.impact-medium {
+  color: #ffd88a;
+  border-color: rgba(255, 176, 32, 0.44);
+  background: rgba(255, 176, 32, 0.12);
+}
+
+.impact-low {
+  color: #9ccfff;
+  border-color: rgba(88, 166, 255, 0.3);
+  background: rgba(88, 166, 255, 0.1);
+}

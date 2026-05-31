@@ -1,0 +1,20 @@
+.empty {
+  margin: 40rpx 0;
+  padding: 48rpx 24rpx;
+  border: 1rpx dashed rgba(118, 170, 230, 0.24);
+  border-radius: 14rpx;
+  text-align: center;
+  background: rgba(17, 22, 29, 0.72);
+}
+
+.empty-title {
+  color: #edf4ff;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.empty-desc {
+  margin-top: 10rpx;
+  color: #8292a8;
+  font-size: 24rpx;
+}

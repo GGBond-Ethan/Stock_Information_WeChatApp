@@ -1,0 +1,52 @@
+.profile-head,
+.info,
+.disclaimer,
+.favorite {
+  padding: 24rpx;
+}
+
+.title {
+  color: #f3f7ff;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+
+.desc,
+.info,
+.disclaimer {
+  margin-top: 10rpx;
+  color: #aab7ca;
+  font-size: 26rpx;
+  line-height: 1.6;
+}
+
+.favorite {
+  display: flex;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin-bottom: 16rpx;
+}
+
+.favorite-type {
+  color: #27d3ff;
+  font-size: 22rpx;
+}
+
+.favorite-title {
+  margin-top: 8rpx;
+  color: #f3f7ff;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.favorite-desc {
+  margin-top: 8rpx;
+  color: #7d8ba1;
+  font-size: 24rpx;
+  line-height: 1.45;
+}
+
+.disclaimer {
+  border-color: rgba(247, 201, 72, 0.35);
+  color: #f7d986;
+}

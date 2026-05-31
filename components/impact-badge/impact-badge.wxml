@@ -1,0 +1,1 @@
+<view class="impact impact-{{levelClass}}">{{level || '低'}}</view>

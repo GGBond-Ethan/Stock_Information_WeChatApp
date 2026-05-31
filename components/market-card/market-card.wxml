@@ -1,0 +1,19 @@
+<view class="card" bindtap="handleTap">
+  <view class="card-head">
+    <view class="meta">
+      <text class="signal"></text>
+      <text class="source">{{source}}</text>
+      <text class="dot">·</text>
+      <text>{{time}}</text>
+    </view>
+    <view class="badges">
+      <impact-badge level="{{impactLevel}}" />
+      <sentiment-tag sentiment="{{sentiment}}" />
+    </view>
+  </view>
+  <view class="title">{{title}}</view>
+  <view class="summary">{{summary}}</view>
+  <view class="tag-row">
+    <text wx:for="{{sectors}}" wx:key="*this" class="mini-tag">{{item}}</text>
+  </view>
+</view>

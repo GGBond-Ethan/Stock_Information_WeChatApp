@@ -1,0 +1,9 @@
+{
+  "usingComponents": {
+    "navigation-bar": "/components/navigation-bar/navigation-bar",
+    "calendar-grid": "/components/calendar-grid/calendar-grid",
+    "impact-badge": "/components/impact-badge/impact-badge",
+    "sentiment-tag": "/components/sentiment-tag/sentiment-tag",
+    "empty-state": "/components/empty-state/empty-state"
+  }
+}

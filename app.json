@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/topics/topics",
+    "pages/topic-detail/topic-detail",
+    "pages/calendar/calendar",
+    "pages/event-detail/event-detail",
+    "pages/profile/profile"
+  ],
+  "window": {
+    "navigationBarTextStyle": "white",
+    "navigationBarBackgroundColor": "#0b0f14",
+    "backgroundColor": "#0b0f14",
+    "navigationStyle": "custom"
+  },
+  "tabBar": {
+    "color": "#7d8da4",
+    "selectedColor": "#58a6ff",
+    "backgroundColor": "#0b0f14",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/topics/topics",
+        "text": "题材"
+      },
+      {
+        "pagePath": "pages/calendar/calendar",
+        "text": "日历"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "navigation-bar": "/components/navigation-bar/navigation-bar",
+    "market-card": "/components/market-card/market-card",
+    "sector-filter": "/components/sector-filter/sector-filter",
+    "empty-state": "/components/empty-state/empty-state"
+  }
+}

@@ -1,0 +1,31 @@
+<navigation-bar title="热点详情" color="#f3f7ff" background="#070b12"></navigation-bar>
+<view class="page-shell" wx:if="{{topic}}">
+  <view class="detail terminal-panel">
+    <view class="meta">{{topic.source}} · {{topic.published_at}} · {{topic.market}}</view>
+    <view class="title">{{topic.title}}</view>
+    <view class="badge-row">
+      <impact-badge level="{{topic.impact_level}}" />
+      <sentiment-tag sentiment="{{topic.sentiment}}" />
+      <text class="category">{{topic.category}}</text>
+    </view>
+    <view class="summary">{{topic.summary}}</view>
+  </view>
+
+  <view class="section-title"><text>影响分析</text></view>
+  <view class="paragraph terminal-panel">{{topic.interpretation}}</view>
+
+  <view class="section-title"><text>关联题材</text></view>
+  <view class="tag-row">
+    <text wx:for="{{topic.related_sectors}}" wx:key="*this" class="mini-tag">{{item}}</text>
+  </view>
+
+  <view class="section-title"><text>关联股票</text></view>
+  <view class="tag-row">
+    <text wx:for="{{topic.related_stocks}}" wx:key="*this" class="stock-tag">{{item}}</text>
+  </view>
+
+  <view class="action-row">
+    <button class="action primary" bindtap="toggleFavorite">{{isFavorite ? '取消收藏' : '收藏热点'}}</button>
+    <button class="action" bindtap="copyLink">复制原文链接</button>
+  </view>
+</view>

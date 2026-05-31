@@ -1,0 +1,10 @@
+node_modules/
+miniprogram_npm/
+dist/
+.next/
+.vercel/
+.DS_Store
+*.log
+project.private.config.json
+.env
+.env.local

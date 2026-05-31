@@ -1,0 +1,37 @@
+<navigation-bar title="我的" back="{{false}}" color="#f3f7ff" background="#070b12"></navigation-bar>
+<view class="page-shell">
+  <view class="profile-head terminal-panel">
+    <view class="title">信息研究工作台</view>
+    <view class="desc">收藏重点题材和事件，后续可迁移到 Supabase Auth 用户体系。</view>
+  </view>
+
+  <view class="section-title">
+    <text>我的收藏</text>
+    <text class="muted">{{favorites.length}} 条</text>
+  </view>
+  <view
+    wx:for="{{favorites}}"
+    wx:key="id"
+    class="favorite terminal-panel"
+    data-index="{{index}}"
+    bindtap="openFavorite"
+  >
+    <view>
+      <view class="favorite-type">{{item.itemType === 'topic' ? '热点题材' : '市场事件'}}</view>
+      <view class="favorite-title">{{item.data.title}}</view>
+      <view class="favorite-desc">{{item.data.summary || item.data.description}}</view>
+    </view>
+    <impact-badge level="{{item.data.impact_level}}" />
+  </view>
+  <empty-state wx:if="{{favorites.length === 0}}" title="还没有收藏" description="在详情页点击收藏后会出现在这里" />
+
+  <view class="section-title"><text>数据说明</text></view>
+  <view class="info terminal-panel">
+    第一版使用 Mock 数据、官方公开信息摘要和手动录入数据结构，不直接抓取需要登录、付费、反爬或可能侵犯版权的平台数据。
+  </view>
+
+  <view class="section-title"><text>免责声明</text></view>
+  <view class="disclaimer terminal-panel">
+    本产品仅用于信息整理、学习和研究，不构成任何投资建议。所有市场信息需以官方公告和交易所披露为准。用户应独立判断并自行承担投资风险。
+  </view>
+</view>

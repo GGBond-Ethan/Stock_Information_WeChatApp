@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "impact-badge": "/components/impact-badge/impact-badge",
+    "sentiment-tag": "/components/sentiment-tag/sentiment-tag"
+  }
+}

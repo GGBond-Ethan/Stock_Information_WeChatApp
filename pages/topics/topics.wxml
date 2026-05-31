@@ -1,0 +1,54 @@
+<navigation-bar title="热点题材" back="{{false}}" color="#edf4ff" background="#0b0f14"></navigation-bar>
+<view class="page-shell">
+  <view class="topic-head terminal-panel">
+    <view>
+      <view class="terminal-kicker">HOT TOPICS CENTER</view>
+      <view class="page-title">A股热点情报中心</view>
+      <view class="page-desc">当前展示 {{topics.length}} 条热点，支持搜索、题材和影响级别筛选</view>
+    </view>
+    <view class="count-box">
+      <text class="mono-num">{{topics.length}}</text>
+      <text>条</text>
+    </view>
+  </view>
+
+  <view class="filter-panel terminal-panel">
+    <view class="search">
+      <input value="{{keyword}}" placeholder="搜索题材、股票、来源" placeholder-class="placeholder" bindinput="onSearch" />
+    </view>
+
+    <view class="filter-label">题材筛选</view>
+    <sector-filter items="{{categories}}" active="{{activeCategory}}" bind:change="onCategoryChange" />
+
+    <view class="impact-row">
+      <view
+        wx:for="{{impactLevels}}"
+        wx:key="*this"
+        class="impact-filter {{activeImpact === item ? 'active' : ''}}"
+        data-value="{{item}}"
+        bindtap="chooseImpact"
+      >{{item}}</view>
+    </view>
+  </view>
+
+  <view class="section-title">
+    <text>情报列表</text>
+    <text class="muted">{{activeCategory}} · {{activeImpact}}</text>
+  </view>
+
+  <market-card
+    wx:for="{{topics}}"
+    wx:key="id"
+    item-id="{{item.id}}"
+    item-type="topic"
+    title="{{item.title}}"
+    summary="{{item.summary}}"
+    source="{{item.source}}"
+    time="{{item.published_at}}"
+    impact-level="{{item.impact_level}}"
+    sentiment="{{item.sentiment}}"
+    sectors="{{item.related_sectors}}"
+    bind:open="openTopic"
+  />
+  <empty-state wx:if="{{topics.length === 0}}" title="没有匹配热点" description="换一个题材或关键词再试" />
+</view>

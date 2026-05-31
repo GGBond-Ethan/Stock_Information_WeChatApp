@@ -1,0 +1,114 @@
+.hero {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18rpx;
+  padding: 26rpx;
+}
+
+.hero-title {
+  margin-top: 8rpx;
+  color: #edf4ff;
+  font-size: 39rpx;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.hero-sub {
+  margin-top: 10rpx;
+  color: #8292a8;
+  font-size: 23rpx;
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.status-pill {
+  flex-shrink: 0;
+  padding: 8rpx 12rpx;
+  border: 1rpx solid rgba(255, 176, 32, 0.34);
+  border-radius: 999rpx;
+  color: #ffd88a;
+  font-size: 20rpx;
+  background: rgba(255, 176, 32, 0.08);
+}
+
+.hero-stats,
+.quick-grid {
+  display: flex;
+  gap: 12rpx;
+}
+
+.stat,
+.quick {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-stats {
+  flex-wrap: wrap;
+  margin-top: 14rpx;
+}
+
+.stat {
+  flex-basis: calc(50% - 6rpx);
+  padding: 18rpx;
+}
+
+.stat-num,
+.stat-label,
+.quick-title,
+.quick-desc {
+  display: block;
+}
+
+.stat-num {
+  font-size: 38rpx;
+  font-weight: 800;
+}
+
+.stat-label,
+.quick-desc {
+  margin-top: 6rpx;
+  color: #8292a8;
+  font-size: 21rpx;
+}
+
+.quick-grid {
+  margin-top: 14rpx;
+}
+
+.quick {
+  padding: 20rpx;
+  text-align: left;
+}
+
+.quick-title {
+  color: #edf4ff;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+
+.event-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18rpx;
+  margin-bottom: 14rpx;
+  padding: 20rpx;
+}
+
+.event-title {
+  color: #edf4ff;
+  font-size: 28rpx;
+  font-weight: 700;
+  line-height: 1.36;
+}
+
+.event-meta {
+  margin-top: 8rpx;
+  color: #8292a8;
+  font-size: 23rpx;
+  font-family: "SF Mono", SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

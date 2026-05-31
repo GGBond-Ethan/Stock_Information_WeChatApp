@@ -1,0 +1,84 @@
+.month-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14rpx 18rpx;
+}
+
+.month-arrow {
+  width: 76rpx;
+  height: 52rpx;
+  border: 1rpx solid #26364f;
+  border-radius: 6rpx;
+  color: #c9d7ee;
+  font-size: 42rpx;
+  line-height: 52rpx;
+  background: #101827;
+}
+
+.month-title {
+  flex: 1;
+  color: #f3f7ff;
+  font-size: 34rpx;
+  font-weight: 800;
+  text-align: center;
+}
+
+.calendar-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+  margin: 16rpx 0;
+}
+
+.month-summary {
+  flex: 1;
+  min-width: 0;
+  color: #9fb0c8;
+  font-size: 24rpx;
+}
+
+.today-btn {
+  flex-shrink: 0;
+  width: 104rpx;
+  height: 48rpx;
+  border: 1rpx solid #26364f;
+  border-radius: 6rpx;
+  color: #071018;
+  font-size: 24rpx;
+  line-height: 48rpx;
+  background: #27d3ff;
+  font-weight: 700;
+}
+
+.event-card {
+  margin-bottom: 16rpx;
+  padding: 22rpx;
+}
+
+.event-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.event-title {
+  color: #f3f7ff;
+  font-size: 30rpx;
+  font-weight: 700;
+}
+
+.event-meta,
+.event-desc {
+  margin-top: 8rpx;
+  color: #7d8ba1;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.event-desc {
+  margin: 16rpx 0;
+  color: #b7c4d8;
+  font-size: 26rpx;
+}

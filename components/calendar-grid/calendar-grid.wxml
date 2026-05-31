@@ -1,0 +1,28 @@
+<view class="calendar">
+  <view class="week-row">
+    <text wx:for="{{weeks}}" wx:key="*this" class="week-label">{{item}}</text>
+  </view>
+  <view class="day-grid">
+    <view
+      wx:for="{{days}}"
+      wx:key="date"
+      class="day {{item.currentMonth ? '' : 'muted-day'}} {{selectedDate === item.date ? 'selected' : ''}} {{item.isToday ? 'today' : ''}}"
+      data-date="{{item.date}}"
+      bindtap="selectDate"
+    >
+      <text class="day-num">{{item.day}}</text>
+      <view class="event-list" wx:if="{{item.visible_events.length}}">
+        <view
+          wx:for="{{item.visible_events}}"
+          wx:for-item="event"
+          wx:key="id"
+          class="event-chip chip-{{event.impact_class}}"
+        >
+          <text wx:if="{{event.calendar_time}}" class="event-time">{{event.calendar_time}}</text>
+          <text class="event-name">{{event.calendar_title}}</text>
+        </view>
+        <text wx:if="{{item.hidden_event_count}}" class="event-more">+{{item.hidden_event_count}}</text>
+      </view>
+    </view>
+  </view>
+</view>

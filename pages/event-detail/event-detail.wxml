@@ -1,0 +1,36 @@
+<navigation-bar title="事件详情" color="#f3f7ff" background="#070b12"></navigation-bar>
+<view class="page-shell" wx:if="{{event}}">
+  <view class="detail terminal-panel">
+    <view class="meta">{{event.event_date}} {{event.event_time}} · {{event.event_type}}</view>
+    <view class="title">{{event.title}}</view>
+    <view class="badge-row">
+      <impact-badge level="{{event.impact_level}}" />
+      <sentiment-tag sentiment="{{event.sentiment}}" />
+    </view>
+    <view class="scope">{{event.market_scope_text}}</view>
+  </view>
+
+  <view class="section-title"><text>事件说明</text></view>
+  <view class="paragraph terminal-panel">{{event.description}}</view>
+
+  <view class="section-title"><text>影响市场</text></view>
+  <view class="tag-row">
+    <text wx:for="{{event.market_scope}}" wx:key="*this" class="mini-tag">{{item}}</text>
+  </view>
+
+  <view class="section-title"><text>相关板块</text></view>
+  <view class="tag-row">
+    <text wx:for="{{event.related_sectors}}" wx:key="*this" class="mini-tag">{{item}}</text>
+  </view>
+
+  <view class="section-title"><text>相关标的</text></view>
+  <view class="tag-row">
+    <text wx:for="{{event.related_stocks}}" wx:key="*this" class="stock-tag">{{item}}</text>
+  </view>
+
+  <view class="action-row">
+    <button class="action primary" bindtap="toggleFavorite">{{isFavorite ? '取消收藏' : '收藏事件'}}</button>
+    <button class="action" bindtap="setReminder">设置提醒</button>
+    <button class="action full" bindtap="copyLink">复制来源链接</button>
+  </view>
+</view>

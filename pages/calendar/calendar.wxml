@@ -1,0 +1,43 @@
+<navigation-bar title="事件日历" back="{{false}}" color="#edf4ff" background="#0b0f14"></navigation-bar>
+<view class="page-shell">
+  <view class="calendar-head terminal-panel">
+    <view class="terminal-kicker">GLOBAL EVENT CALENDAR</view>
+    <view class="head-row">
+      <view>
+        <view class="page-title">全球市场事件日历</view>
+        <view class="month-summary">{{monthSummary}}</view>
+      </view>
+      <view class="month-chip mono-num">{{monthLabel}}</view>
+    </view>
+    <view class="month-bar">
+      <button class="month-arrow" bindtap="prevMonth">‹ 上一月</button>
+      <button class="today-btn" bindtap="goToday">今日</button>
+      <button class="month-arrow" bindtap="nextMonth">下一月 ›</button>
+    </view>
+  </view>
+
+  <calendar-grid days="{{days}}" selected-date="{{selectedDate}}" bind:select="selectDate" />
+
+  <view class="section-title">
+    <text>{{selectedDate}} 事件</text>
+    <text class="muted">{{selectedEvents.length}} 条</text>
+  </view>
+  <view
+    wx:for="{{selectedEvents}}"
+    wx:key="id"
+    class="event-card terminal-panel"
+    data-id="{{item.id}}"
+    bindtap="openEvent"
+  >
+    <view class="event-top">
+      <view>
+        <view class="event-title">{{item.title}}</view>
+        <view class="event-meta">{{item.event_time}} · {{item.event_type}} · {{item.market_scope_text}}</view>
+      </view>
+      <impact-badge level="{{item.impact_level}}" />
+    </view>
+    <view class="event-desc">{{item.description}}</view>
+    <sentiment-tag sentiment="{{item.sentiment}}" />
+  </view>
+  <empty-state wx:if="{{selectedEvents.length === 0}}" title="当日暂无事件" description="点击其他日期查看事件安排" />
+</view>
