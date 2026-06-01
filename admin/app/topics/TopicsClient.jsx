@@ -13,7 +13,7 @@ const emptyTopic = {
   related_stocks: '',
   sentiment: '中性',
   impact_level: '中',
-  market: 'A股',
+  market: '本地资讯',
   tags: '',
   interpretation: ''
 }

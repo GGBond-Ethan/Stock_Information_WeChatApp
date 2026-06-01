@@ -4,7 +4,7 @@
     <view class="terminal-kicker">GLOBAL EVENT CALENDAR</view>
     <view class="head-row">
       <view>
-        <view class="page-title">全球市场事件日历</view>
+        <view class="page-title">全球重要事件日历</view>
         <view class="month-summary">{{monthSummary}}</view>
       </view>
       <view class="month-chip mono-num">{{monthLabel}}</view>

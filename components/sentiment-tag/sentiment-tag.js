@@ -11,8 +11,8 @@ Component({
   observers: {
     sentiment(value) {
       const map = {
-        利好: 'positive',
-        利空: 'negative',
+        正面: 'positive',
+        谨慎: 'negative',
         中性: 'neutral',
         不确定: 'uncertain'
       }

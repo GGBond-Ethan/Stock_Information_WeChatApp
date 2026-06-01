@@ -1,12 +1,12 @@
-<navigation-bar title="市场情报终端" back="{{false}}" color="#edf4ff" background="#0b0f14"></navigation-bar>
+<navigation-bar title="资讯情报中心" back="{{false}}" color="#edf4ff" background="#0b0f14"></navigation-bar>
 <view class="page-shell">
   <view class="hero terminal-panel">
     <view class="hero-copy">
-      <view class="terminal-kicker">MARKET INTEL TERMINAL</view>
+      <view class="terminal-kicker">INFO BRIEF CENTER</view>
       <view class="hero-title">热点题材与全球事件日历</view>
       <view class="hero-sub">Mock 数据模式 · {{today}}</view>
     </view>
-    <view class="status-pill">非投资建议</view>
+    <view class="status-pill">仅供学习</view>
   </view>
 
   <view class="hero-stats">
@@ -24,18 +24,18 @@
     </view>
     <view class="stat terminal-panel">
       <text class="stat-num market-green mono-num">4</text>
-      <text class="stat-label">覆盖市场</text>
+      <text class="stat-label">覆盖范围</text>
     </view>
   </view>
 
   <view class="quick-grid">
     <button class="quick terminal-panel" bindtap="goTopics">
       <text class="quick-title">题材筛选</text>
-      <text class="quick-desc">搜索热点、板块、股票</text>
+      <text class="quick-desc">搜索热点、板块、项目</text>
     </button>
     <button class="quick terminal-panel" bindtap="goCalendar">
       <text class="quick-title">事件日历</text>
-      <text class="quick-desc">宏观、财报、会议</text>
+      <text class="quick-desc">宏观、业绩发布、会议</text>
     </button>
   </view>
 

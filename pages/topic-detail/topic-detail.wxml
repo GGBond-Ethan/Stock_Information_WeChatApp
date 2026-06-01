@@ -19,7 +19,7 @@
     <text wx:for="{{topic.related_sectors}}" wx:key="*this" class="mini-tag">{{item}}</text>
   </view>
 
-  <view class="section-title"><text>关联股票</text></view>
+  <view class="section-title"><text>关联项目</text></view>
   <view class="tag-row">
     <text wx:for="{{topic.related_stocks}}" wx:key="*this" class="stock-tag">{{item}}</text>
   </view>

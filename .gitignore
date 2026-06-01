@@ -3,6 +3,7 @@ miniprogram_npm/
 dist/
 .next/
 .vercel/
+.cloudbase/
 .DS_Store
 *.log
 project.private.config.json

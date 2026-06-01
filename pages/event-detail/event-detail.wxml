@@ -13,7 +13,7 @@
   <view class="section-title"><text>事件说明</text></view>
   <view class="paragraph terminal-panel">{{event.description}}</view>
 
-  <view class="section-title"><text>影响市场</text></view>
+  <view class="section-title"><text>影响范围</text></view>
   <view class="tag-row">
     <text wx:for="{{event.market_scope}}" wx:key="*this" class="mini-tag">{{item}}</text>
   </view>
@@ -23,7 +23,7 @@
     <text wx:for="{{event.related_sectors}}" wx:key="*this" class="mini-tag">{{item}}</text>
   </view>
 
-  <view class="section-title"><text>相关标的</text></view>
+  <view class="section-title"><text>相关项目</text></view>
   <view class="tag-row">
     <text wx:for="{{event.related_stocks}}" wx:key="*this" class="stock-tag">{{item}}</text>
   </view>

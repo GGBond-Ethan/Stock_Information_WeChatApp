@@ -3,7 +3,7 @@
   <view class="topic-head terminal-panel">
     <view>
       <view class="terminal-kicker">HOT TOPICS CENTER</view>
-      <view class="page-title">A股热点情报中心</view>
+      <view class="page-title">本地资讯热点情报中心</view>
       <view class="page-desc">当前展示 {{topics.length}} 条热点，支持搜索、题材和影响级别筛选</view>
     </view>
     <view class="count-box">
@@ -14,7 +14,7 @@
 
   <view class="filter-panel terminal-panel">
     <view class="search">
-      <input value="{{keyword}}" placeholder="搜索题材、股票、来源" placeholder-class="placeholder" bindinput="onSearch" />
+      <input value="{{keyword}}" placeholder="搜索题材、项目、来源" placeholder-class="placeholder" bindinput="onSearch" />
     </view>
 
     <view class="filter-label">题材筛选</view>

@@ -60,7 +60,7 @@ export default function EventsClient() {
   return (
     <main className="min-h-screen bg-slate-950 p-8 text-slate-100">
       <section className="mx-auto max-w-5xl">
-        <h1 className="text-2xl font-bold">市场事件录入</h1>
+        <h1 className="text-2xl font-bold">重要事件录入</h1>
         <div className="mt-6 grid gap-4 rounded border border-slate-800 bg-slate-900 p-5">
           {Object.keys(emptyEvent).map(key => (
             <label key={key} className="grid gap-2 text-sm">

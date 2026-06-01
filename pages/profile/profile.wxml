@@ -17,7 +17,7 @@
     bindtap="openFavorite"
   >
     <view>
-      <view class="favorite-type">{{item.itemType === 'topic' ? '热点题材' : '市场事件'}}</view>
+      <view class="favorite-type">{{item.itemType === 'topic' ? '热点题材' : '重要事件'}}</view>
       <view class="favorite-title">{{item.data.title}}</view>
       <view class="favorite-desc">{{item.data.summary || item.data.description}}</view>
     </view>
@@ -32,6 +32,6 @@
 
   <view class="section-title"><text>免责声明</text></view>
   <view class="disclaimer terminal-panel">
-    本产品仅用于信息整理、学习和研究，不构成任何投资建议。所有市场信息需以官方公告和交易所披露为准。用户应独立判断并自行承担投资风险。
+    本产品仅用于公开信息整理、学习和记录，不提供任何判断结论。内容请以官方公开信息为准，并由用户自行核验。
   </view>
 </view>
